@@ -1427,3 +1427,7 @@ img.greview-avatar { object-fit: cover; background: #e8eee5; }
 .greview-photos a:only-child { grid-column: 1 / -1; }
 .greview-photos a:only-child img { height: 150px; }
 @media (max-width: 768px) { .greview-photos img { height: 110px; } }
+
+/* Contrast fixes */
+.greviews-caption a { color: var(--primary); }
+.mcta-wa { background: #157a42 !important; }
