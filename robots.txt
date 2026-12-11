@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://newwestturf.co.uk/sitemap.xml

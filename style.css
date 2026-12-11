@@ -1127,3 +1127,7 @@ body.menu-open::before {
   .hero h1 { font-size: 2.5rem; }
   .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Phone links (added for SEO / click-to-call) */
+.detail-item > a[href^="tel:"] { color: rgba(255,255,255,0.7); }
+.section-header a[href^="tel:"], .footer-brand a[href^="tel:"] { color: inherit; font-weight: 600; text-decoration: underline; }
