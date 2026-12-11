@@ -1318,3 +1318,6 @@ body.menu-open::before {
   .mcta-quote { background: var(--accent); color: var(--primary); }
   body { padding-bottom: 72px; }
 }
+
+/* Google reviews widget: clean look, no placeholder border */
+.reviews-section .elfsight-widget-wrapper { border: none; background: transparent; padding: 0; margin-top: 10px; min-height: 0; display: block; }
