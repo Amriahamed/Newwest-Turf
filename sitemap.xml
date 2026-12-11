@@ -3,9 +3,46 @@
   <url>
     <loc>https://newwestturf.co.uk/</loc>
     <lastmod>2026-12-11</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-laying-luton.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/fresh-natural-turf-supply-only.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/commercial-turf.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-laying-dunstable.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-laying-harpenden.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-laying-st-albans.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newwestturf.co.uk/portfolio.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/new-turf-aftercare.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

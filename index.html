@@ -94,12 +94,12 @@
           <span></span>
         </button>
         <nav class="nav-links">
-          <a href="index.html#home">Home</a>
-          <a href="index.html#about">About</a>
-          <a href="index.html#services">Services</a>
-          <a href="portfolio.html">Previous Works</a>
+          <a href="/" class="active">Home</a>
+          <a href="turf-laying-luton.html">Turf Laying</a>
+          <a href="fresh-natural-turf-supply-only.html">Turf Supply</a>
+          <a href="portfolio.html">Our Work</a>
           <a href="index.html#reviews">Reviews</a>
-          <a href="index.html#contact" class="btn-primary nav-btn">Get a Quote</a>
+          <a href="#contact" class="btn-primary nav-btn">Get a Quote</a>
         </nav>
       </div>
     </div>
@@ -200,7 +200,7 @@
             <h3>Turf Supply &amp; Installation</h3>
             <p>Transform your yard instantly with premium turf supplied and professionally installed by our team. We
               ensure proper preparation and expert fixing for a healthy, vibrant lawn.</p>
-            <a href="portfolio.html" class="service-link">View our work <svg xmlns="http://www.w3.org/2000/svg"
+            <a href="turf-laying-luton.html" class="service-link">Turf laying details <svg xmlns="http://www.w3.org/2000/svg"
                 width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -217,7 +217,7 @@
             <h3>Supply Only (Delivery)</h3>
             <p>If you don't need installation and only need the turf, we can deliver premium, fresh-cut turf rolls
               straight to your door, ready for you to lay yourself.</p>
-            <a href="#contact" class="service-link">Order delivery <svg xmlns="http://www.w3.org/2000/svg" width="16"
+            <a href="fresh-natural-turf-supply-only.html" class="service-link">Order turf delivery <svg xmlns="http://www.w3.org/2000/svg" width="16"
                 height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -234,7 +234,7 @@
             <h3>Commercial Turf Supply</h3>
             <p>Durable, high-quality turf solutions for businesses and public spaces, supplied and installed to create a
               welcoming exterior for your clients and customers.</p>
-            <a href="portfolio.html" class="service-link">View our work <svg xmlns="http://www.w3.org/2000/svg"
+            <a href="commercial-turf.html" class="service-link">Commercial turf <svg xmlns="http://www.w3.org/2000/svg"
                 width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -319,8 +319,7 @@
         <li>Luton</li><li>Dunstable</li><li>Houghton Regis</li><li>Harpenden</li><li>St Albans</li><li>Hitchin</li>
         <li>Leighton Buzzard</li><li>Bedford</li><li>Bedfordshire</li><li>Hertfordshire</li><li>Cambridgeshire</li><li>London</li>
       </ul>
-      <div>
-      </div>
+      <p class="text-center more-areas">See our local pages for <a href="turf-laying-luton.html">turf laying in Luton</a>, <a href="turf-laying-dunstable.html">Dunstable</a>, <a href="turf-laying-harpenden.html">Harpenden</a> and <a href="turf-laying-st-albans.html">St Albans</a>.</p>
     </div>
   </section>
 
@@ -390,7 +389,7 @@
         </details>
         <details>
           <summary>How do I look after new turf?</summary>
-          <p>Water it well straight after laying and then regularly for the first two weeks, so the soil underneath stays moist. Keep foot traffic light until the roots have taken hold, and wait until it has rooted before the first gentle mow.</p>
+          <p>Water it well straight after laying and then regularly for the first two weeks, so the soil underneath stays moist. Keep foot traffic light until the roots have taken hold, and wait until it has rooted before the first gentle mow. Our <a href="new-turf-aftercare.html">new turf aftercare guide</a> has the full week-by-week steps.</p>
         </details>
         <details>
           <summary>Do you work for businesses as well as homes?</summary>
@@ -442,26 +441,51 @@
           <form action="https://api.web3forms.com/submit" method="POST" class="contact-form" id="form">
             <input type="hidden" name="access_key" value="a393b83a-b4b0-4bea-a136-899756226c21">
             <!-- Success Page Redirect -->
-            <input type="hidden" name="redirect" value="https://web3forms.com/success">
+            <input type="hidden" name="redirect" value="https://newwestturf.co.uk/thank-you.html">
+            <input type="hidden" name="subject" value="New quote request from newwestturf.co.uk (Home page)">
+            <input type="hidden" name="from_name" value="Newwest Turf website">
+            <input type="checkbox" name="botcheck" class="hidden-field" style="display:none" tabindex="-1" autocomplete="off">
 
             <div class="form-group">
               <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" required placeholder="John Doe">
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="John Doe">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="07123 456789">
+              </div>
+              <div class="form-group">
+                <label for="postcode">Postcode</label>
+                <input type="text" id="postcode" name="postcode" autocomplete="postal-code" placeholder="LU1 1AA">
+              </div>
             </div>
             <div class="form-group">
               <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" required placeholder="john@example.com">
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="john@example.com">
             </div>
-            <div class="form-group">
-              <label for="phone">Phone Number</label>
-              <input type="tel" id="phone" name="phone" placeholder="07123 456789">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="service">Service</label>
+                <select id="service" name="service">
+                  <option selected>Turf supply and laying</option>
+                  <option>Turf supply only (delivery)</option>
+                  <option>Commercial turf</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="area">Approx. lawn size</label>
+                <input type="text" id="area" name="lawn_size" placeholder="e.g. 8m x 5m">
+              </div>
             </div>
             <div class="form-group">
               <label for="message">How can we help?</label>
               <textarea id="message" name="message" rows="4" required
-                placeholder="Tell us about your project..."></textarea>
+                placeholder="Tell us about your garden and when you'd like the work done..."></textarea>
             </div>
-            <button type="submit" class="btn-primary form-submit">Send Message</button>
+            <button type="submit" class="btn-primary form-submit">Get My Free Quote</button>
+            <p class="form-note">We usually reply the same day. Prefer to talk? Call or WhatsApp <a href="tel:+447498896377">+44 7498 896377</a>.</p>
           </form>
         </div>
       </div>
@@ -471,7 +495,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-content">
+      <div class="footer-content footer-4col">
         <div class="footer-brand">
           <a href="/" class="logo">
             <span class="logo-new" style="color: rgb(9, 193, 31);">newwest</span><span class="logo-west"
@@ -481,15 +505,25 @@
           <p><a href="tel:+447498896377">+44 7498 896377</a> &middot; newwestuk@gmail.com</p>
         </div>
         <div class="footer-links">
-          <h3>Quick Links</h3>
-          <a href="index.html#home">Home</a>
-          <a href="index.html#about">About</a>
-          <a href="portfolio.html">Previous Works</a>
-          <a href="index.html#services">Services</a>
-          <a href="index.html#areas">Areas We Cover</a>
+          <h3>Services</h3>
+          <a href="turf-laying-luton.html">Turf Laying in Luton</a>
+          <a href="fresh-natural-turf-supply-only.html">Turf Supply Only</a>
+          <a href="commercial-turf.html">Commercial Turf</a>
+          <a href="portfolio.html">Our Work</a>
+        </div>
+        <div class="footer-links">
+          <h3>Areas</h3>
+          <a href="turf-laying-luton.html">Luton</a>
+          <a href="turf-laying-dunstable.html">Dunstable</a>
+          <a href="turf-laying-harpenden.html">Harpenden</a>
+          <a href="turf-laying-st-albans.html">St Albans</a>
+        </div>
+        <div class="footer-links">
+          <h3>Help</h3>
+          <a href="new-turf-aftercare.html">New Turf Aftercare</a>
           <a href="index.html#faq">FAQ</a>
           <a href="https://maps.google.com/?cid=7870162326385542182" target="_blank" rel="noopener">Google Reviews</a>
-          <a href="index.html#contact">Contact</a>
+          <a href="#contact">Get a Free Quote</a>
         </div>
       </div>
       <div class="footer-bottom">
@@ -498,8 +532,14 @@
     </div>
   </footer>
 
+  <!-- Mobile quick-contact bar -->
+  <div class="mobile-cta" role="navigation" aria-label="Quick contact">
+    <a href="tel:+447498896377" class="mcta-call">Call</a>
+    <a href="https://wa.me/447498896377" class="mcta-wa" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#contact" class="mcta-quote">Free Quote</a>
+  </div>
+
   <script src="script.js"></script>
 </body>
 
 </html>
-
