@@ -1414,3 +1414,6 @@ header.scrolled .nav-shell { background: rgba(255, 255, 255, 0.85); }
   .hero-badge { font-size: 0.72rem; letter-spacing: 0.1em; padding: 8px 12px; }
   .hero-cta { gap: 12px; }
 }
+
+/* Sharp hero: no zoom (zoom enlarged and softened the photo) */
+.hero-bg img { transform: none; animation: none; object-position: 50% 55%; }

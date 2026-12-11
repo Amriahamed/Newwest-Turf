@@ -73,7 +73,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
     rel="stylesheet">
-  <link rel="preload" as="image" href="images/hero-lawn.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="images/hero-garden.webp" imagesrcset="images/hero-garden-m.webp 900w, images/hero-garden.webp 1600w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="style.css">
 </head>
 
@@ -108,7 +108,7 @@
   <!-- Hero Section -->
   <section id="home" class="hero">
     <div class="hero-bg">
-      <img src="images/hero-lawn.webp" alt="Freshly laid striped lawn in a Luton-area garden by Newwest Turf" fetchpriority="high" width="1600" height="900">
+      <img src="images/hero-garden.webp" srcset="images/hero-garden-m.webp 900w, images/hero-garden.webp 1600w" sizes="100vw" alt="Freshly laid striped lawn with a garden room, laid by Newwest Turf" fetchpriority="high" width="1600" height="900">
       <div class="hero-overlay"></div>
     </div>
     <div class="hero-content fade-in-up">
@@ -116,8 +116,8 @@
       <h1>Turf Supply &amp; Turf Laying<br><span>in Luton &amp; Beyond.</span></h1>
       <p>Fresh-cut turf delivered and professionally laid in Luton, Dunstable, Harpenden, St Albans and across Bedfordshire, Hertfordshire, Cambridgeshire and London.</p>
       <div class="hero-cta">
-        <a href="#contact" class="btn-primary">Free Consultation</a>
-        <a href="#services" class="btn-secondary">Explore Services</a>
+        <a href="#contact" class="btn-primary">Get a Free Quote</a>
+        <a href="https://wa.me/447498896377" class="btn-secondary" target="_blank" rel="noopener">WhatsApp Us</a>
       </div>
     </div>
   </section>
@@ -131,65 +131,6 @@
         <li><strong>Fresh-cut</strong><span>natural turf</span></li>
         <li><strong>Luton-based</strong><span>local team</span></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about section-padding">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text slide-in-left">
-          <p class="section-subtitle">Why Choose Us</p>
-          <h2 class="section-title">Luton&rsquo;s 5-Star Turf Supply &amp; Laying Team</h2>
-          <p>At Newwest Turf, we believe your outdoor space should be a beautiful oasis that you can enjoy year-round.
-            Our expert team provides premium turf supply and flawless installation to bring your garden to life.</p>
-          <p>Based in <strong>Luton</strong>, we lay new lawns and deliver fresh-cut turf rolls to homes, landlords, builders and
-            businesses in Dunstable, Houghton Regis, Harpenden, St Albans, Hitchin, Leighton Buzzard, Bedford and across
-            <strong>Bedfordshire, Hertfordshire, Cambridgeshire and London</strong>.</p>
-          <p>Every job starts with proper ground preparation, because a lawn is only as good as the soil underneath it.
-            Whether you want us to lay the turf for you or you just need fresh rolls delivered, you deal directly with
-            the team doing the work.</p>
-          <ul class="feature-list">
-            <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-              <span>5+ Years of Experience</span>
-            </li>
-            <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-              <span>Eco-friendly & Pet-Safe Options</span>
-            </li>
-            <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-              <span>Competitive Pricing</span>
-            </li>
-            <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-                <polyline points="22 4 12 14.01 9 11.01"></polyline>
-              </svg>
-              <span>Professional, Fast Installation</span>
-            </li>
-          </ul>
-        </div>
-        <div class="about-image slide-in-right">
-          <div class="img-wrapper">
-            <img loading="lazy" src="images/about-lawn.webp" alt="Finished new lawn next to a patio, laid by Newwest Turf" width="1200" height="675">
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -258,35 +199,6 @@
     </div>
   </section>
 
-  <!-- How We Lay Turf -->
-  <section id="process" class="process section-padding">
-    <div class="container">
-      <div class="text-center section-header fade-in-up">
-        <p class="section-subtitle">How It Works</p>
-        <h2 class="section-title">How We Lay Your New Lawn</h2>
-        <p>A simple four-step process, from your first message to a finished lawn.</p>
-      </div>
-      <ol class="process-steps fade-in-up">
-        <li>
-          <h3>Free Quote</h3>
-          <p>Send us a message, call or WhatsApp with your garden size and a few photos. We reply quickly with a clear, no-obligation price.</p>
-        </li>
-        <li>
-          <h3>Ground Preparation</h3>
-          <p>We clear the old grass and weeds, rotavate and level the soil, and rake it smooth so the new turf sits flat and roots properly.</p>
-        </li>
-        <li>
-          <h3>Fresh Turf Laid</h3>
-          <p>Fresh-cut turf rolls are laid tightly together in neat rows, with edges trimmed around paths, beds and stepping stones.</p>
-        </li>
-        <li>
-          <h3>Aftercare Advice</h3>
-          <p>We explain how to water and look after your new lawn in the first few weeks so it settles in and stays green.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
   <!-- Previous Works Preview -->
   <section id="home-works" class="home-works section-padding bg-light">
     <div class="container">
@@ -314,24 +226,6 @@
       <div class="text-center" style="margin-top: 28px;">
         <a href="portfolio.html" class="btn-primary">See More Projects</a>
       </div>
-    </div>
-  </section>
-
-  <!-- Areas We Cover -->
-  <section id="areas" class="services section-padding">
-    <div class="container">
-      <div class="text-center section-header fade-in-up">
-        <p class="section-subtitle">Areas We Cover</p>
-        <h2 class="section-title">Turf Laying &amp; Turf Delivery Near You</h2>
-        <p>Newwest Turf is based in <strong>Luton</strong> and supplies and lays turf for homes and businesses across
-          Bedfordshire, Hertfordshire, Cambridgeshire and London. Not sure if we cover your postcode? Call or WhatsApp
-          us on <a href="tel:+447498896377">+44 7498 896377</a> for a free quote.</p>
-      </div>
-      <ul class="area-list fade-in-up">
-        <li>Luton</li><li>Dunstable</li><li>Houghton Regis</li><li>Harpenden</li><li>St Albans</li><li>Hitchin</li>
-        <li>Leighton Buzzard</li><li>Bedford</li><li>Bedfordshire</li><li>Hertfordshire</li><li>Cambridgeshire</li><li>London</li>
-      </ul>
-      <p class="text-center more-areas">See our local pages for <a href="turf-laying-luton.html">turf laying in Luton</a>, <a href="turf-laying-dunstable.html">Dunstable</a>, <a href="turf-laying-harpenden.html">Harpenden</a> and <a href="turf-laying-st-albans.html">St Albans</a>.</p>
     </div>
   </section>
 
@@ -410,6 +304,112 @@
         <img loading="lazy" src="previousworks/7.jpeg" alt="Finished lawn with a garden room at the end by Newwest Turf" width="1600" height="900">
       </div>
       <p class="greviews-caption"><a href="portfolio.html">See more lawns we have laid &rarr;</a></p>
+    </div>
+  </section>
+
+  <!-- How We Lay Turf -->
+  <section id="process" class="process section-padding bg-light">
+    <div class="container">
+      <div class="text-center section-header fade-in-up">
+        <p class="section-subtitle">How It Works</p>
+        <h2 class="section-title">How We Lay Your New Lawn</h2>
+        <p>A simple four-step process, from your first message to a finished lawn.</p>
+      </div>
+      <ol class="process-steps fade-in-up">
+        <li>
+          <h3>Free Quote</h3>
+          <p>Send us a message, call or WhatsApp with your garden size and a few photos. We reply quickly with a clear, no-obligation price.</p>
+        </li>
+        <li>
+          <h3>Ground Preparation</h3>
+          <p>We clear the old grass and weeds, rotavate and level the soil, and rake it smooth so the new turf sits flat and roots properly.</p>
+        </li>
+        <li>
+          <h3>Fresh Turf Laid</h3>
+          <p>Fresh-cut turf rolls are laid tightly together in neat rows, with edges trimmed around paths, beds and stepping stones.</p>
+        </li>
+        <li>
+          <h3>Aftercare Advice</h3>
+          <p>We explain how to water and look after your new lawn in the first few weeks so it settles in and stays green.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text slide-in-left">
+          <p class="section-subtitle">Why Choose Us</p>
+          <h2 class="section-title">Luton&rsquo;s 5-Star Turf Supply &amp; Laying Team</h2>
+          <p>At Newwest Turf, we believe your outdoor space should be a beautiful oasis that you can enjoy year-round.
+            Our expert team provides premium turf supply and flawless installation to bring your garden to life.</p>
+          <p>Based in <strong>Luton</strong>, we lay new lawns and deliver fresh-cut turf rolls to homes, landlords, builders and
+            businesses in Dunstable, Houghton Regis, Harpenden, St Albans, Hitchin, Leighton Buzzard, Bedford and across
+            <strong>Bedfordshire, Hertfordshire, Cambridgeshire and London</strong>.</p>
+          <p>Every job starts with proper ground preparation, because a lawn is only as good as the soil underneath it.
+            Whether you want us to lay the turf for you or you just need fresh rolls delivered, you deal directly with
+            the team doing the work.</p>
+          <ul class="feature-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>5+ Years of Experience</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Eco-friendly & Pet-Safe Options</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Competitive Pricing</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+              <span>Professional, Fast Installation</span>
+            </li>
+          </ul>
+        </div>
+        <div class="about-image slide-in-right">
+          <div class="img-wrapper">
+            <img loading="lazy" src="images/about-lawn.webp" alt="Finished new lawn next to a patio, laid by Newwest Turf" width="1200" height="675">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Areas We Cover -->
+  <section id="areas" class="services section-padding">
+    <div class="container">
+      <div class="text-center section-header fade-in-up">
+        <p class="section-subtitle">Areas We Cover</p>
+        <h2 class="section-title">Turf Laying &amp; Turf Delivery Near You</h2>
+        <p>Newwest Turf is based in <strong>Luton</strong> and supplies and lays turf for homes and businesses across
+          Bedfordshire, Hertfordshire, Cambridgeshire and London. Not sure if we cover your postcode? Call or WhatsApp
+          us on <a href="tel:+447498896377">+44 7498 896377</a> for a free quote.</p>
+      </div>
+      <ul class="area-list fade-in-up">
+        <li>Luton</li><li>Dunstable</li><li>Houghton Regis</li><li>Harpenden</li><li>St Albans</li><li>Hitchin</li>
+        <li>Leighton Buzzard</li><li>Bedford</li><li>Bedfordshire</li><li>Hertfordshire</li><li>Cambridgeshire</li><li>London</li>
+      </ul>
+      <p class="text-center more-areas">See our local pages for <a href="turf-laying-luton.html">turf laying in Luton</a>, <a href="turf-laying-dunstable.html">Dunstable</a>, <a href="turf-laying-harpenden.html">Harpenden</a> and <a href="turf-laying-st-albans.html">St Albans</a>.</p>
     </div>
   </section>
 
