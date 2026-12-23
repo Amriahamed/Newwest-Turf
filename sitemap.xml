@@ -11,11 +11,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://newwestturf.co.uk/fresh-natural-turf-supply-only.html</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://newwestturf.co.uk/commercial-turf.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -44,5 +39,40 @@
     <loc>https://newwestturf.co.uk/new-turf-aftercare.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-luton.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-bedford.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-cambridge.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-sandy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-biggleswade.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-st-neots.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://newwestturf.co.uk/turf-supply-and-laying-hitchin.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

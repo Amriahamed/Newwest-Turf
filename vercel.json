@@ -18,5 +18,37 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/fresh-natural-turf-supply-only.html",
+      "destination": "/turf-supply-and-laying-luton.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fresh-natural-turf-supply-only",
+      "destination": "/turf-supply-and-laying-luton.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/turf-supply-bedford.html",
+      "destination": "/turf-supply-and-laying-bedford.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/turf-laying-bedford.html",
+      "destination": "/turf-supply-and-laying-bedford.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/turf-supply-cambridge.html",
+      "destination": "/turf-supply-and-laying-cambridge.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/turf-laying-cambridge.html",
+      "destination": "/turf-supply-and-laying-cambridge.html",
+      "statusCode": 301
+    }
   ]
 }
