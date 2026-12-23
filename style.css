@@ -1445,3 +1445,8 @@ img.greview-avatar { object-fit: cover; background: #e8eee5; }
 .price-table td:last-child { font-weight: 700; color: var(--primary); }
 .price-table tr:last-child td { border-bottom: none; }
 .footer-links a { line-height: 1.5; }
+
+/* Footer social links */
+.footer-social { display: flex; gap: 10px; margin-top: 16px; }
+.footer-social a { width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,0.08); color: #fff; transition: background 0.25s ease, transform 0.25s ease; }
+.footer-social a:hover { background: var(--primary-light); transform: translateY(-2px); }
